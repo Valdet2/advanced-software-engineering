@@ -1,13 +1,42 @@
 public class PricingService
 {
-    public int Price(string plan, int fee)
+    private readonly Dictionary<string, IPricingPolicy> policies;
+
+    public PricingService(IEnumerable<IPricingPolicy> policies)
     {
-        if (plan == "STUDENT")
-            return (int)(fee * 90L / 100);
-        if (plan == "PROFESSOR")
-            return (int)(fee * 80L / 100);
-        if (plan == "ALUMNI")
-            return (int)(fee * 85L / 100);
+        ArgumentNullException.ThrowIfNull(policies);
+
+        this.policies = new Dictionary<string, IPricingPolicy>(
+            StringComparer.OrdinalIgnoreCase);
+
+        foreach (var policy in policies)
+        {
+            ArgumentNullException.ThrowIfNull(policy);
+
+            if (!this.policies.TryAdd(policy.Plan, policy))
+            {
+                throw new ArgumentException(
+                    $"A pricing policy for '{policy.Plan}' already exists.",
+                    nameof(policies));
+            }
+        }
+    }
+
+    public int Price(string? plan, int fee)
+    {
+        if (fee < 0)
+        {
+            throw new ArgumentOutOfRangeException(
+                nameof(fee),
+                "Fee cannot be negative.");
+        }
+
+        if (plan != null &&
+            policies.TryGetValue(plan, out var policy))
+        {
+            return policy.Calculate(fee);
+        }
+
         return fee;
     }
 }

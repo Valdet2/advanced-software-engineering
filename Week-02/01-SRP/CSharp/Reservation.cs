@@ -1,13 +1,14 @@
+csharp
 public class Reservation
 {
-    public string Student { get; }
-    public string Course { get; }
-    public int Cents { get; }
+    public string StudentName { get; set; }
+    public string CourseTitle { get; set; }
+    public int Total { get; set; }
 
-    public Reservation(string student, string course, int cents)
+    public Reservation(string studentName, string courseTitle, int total)
     {
-        Student = student;
-        Course = course;
-        Cents = cents;
+        StudentName = studentName;
+        CourseTitle = courseTitle;
+        Total = total;
     }
 }

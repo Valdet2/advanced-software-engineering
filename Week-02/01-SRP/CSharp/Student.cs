@@ -1,7 +1,7 @@
 public class Student
 {
-    public string Name { get; }
-    public string Plan { get; }
+    public string Name { get; set; }
+    public string Plan { get; set; }
 
     public Student(string name, string plan)
     {

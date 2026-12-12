@@ -1,13 +1,72 @@
-Console.OutputEncoding = System.Text.Encoding.UTF8;
-if (args.Contains("--test"))
+public class Program
 {
-    ReservationTest.Run();
-    return;
+    public static void Main()
+    {
+        Course course = new Course(
+            "C# Programming",
+            10000,
+            5
+        );
+
+        Student student = new Student(
+            "Ardi",
+            "STUDENT"
+        );
+
+        SeatAvailabilityService seatService =
+            new SeatAvailabilityService();
+
+        PriceCalculator priceCalculator =
+            new PriceCalculator();
+
+        PaymentService paymentService =
+            new PaymentService();
+
+        ReservationRepository reservationRepository =
+            new ReservationRepository();
+
+        NotificationService notificationService =
+            new NotificationService();
+
+        ReservationService reservationService =
+            new ReservationService(
+                course,
+                seatService,
+                priceCalculator,
+                paymentService,
+                reservationRepository,
+                notificationService
+            );
+
+        string result = reservationService.Reserve(student);
+
+        Console.WriteLine(result);
+
+        Console.WriteLine("\n--- PAYMENTS ---");
+
+        foreach (int charge in paymentService.Charges)
+        {
+            Console.WriteLine(charge);
+        }
+
+        Console.WriteLine("\n--- RESERVATIONS ---");
+
+        foreach (Reservation reservation in reservationRepository.Rows)
+        {
+            Console.WriteLine(
+                $"{reservation.StudentName} - " +
+                $"{reservation.CourseTitle} - " +
+                $"{reservation.Total}"
+            );
+        }
+
+        Console.WriteLine("\n--- MESSAGES ---");
+
+        foreach (string message in notificationService.Messages)
+        {
+            Console.WriteLine(message);
+        }
+
+        Console.WriteLine($"\nSeats remaining: {course.Seats}");
+    }
 }
-var course = new Course("Java Advanced", 10000, 1);
-var service = new ReservationService(course);
-Console.WriteLine("Ana " + service.Reserve(new Student("Ana", "STUDENT")));
-Console.WriteLine("Ben " + service.Reserve(new Student("Ben", "STANDARD")));
-Console.WriteLine(service.Messages[0]);
-Console.WriteLine("Pagesat në centë [" + string.Join(", ", service.Charges) + "]");
-Console.WriteLine("Vende të lira " + course.Seats);
