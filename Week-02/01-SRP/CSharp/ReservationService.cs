@@ -1,25 +1,48 @@
 public class ReservationService
 {
     private readonly Course course;
-    public List<int> Charges { get; } = new();
-    public List<Reservation> Rows { get; } = new();
-    public List<string> Messages { get; } = new();
+    private readonly SeatAvailabilityService seatService;
+    private readonly PriceCalculator priceCalculator;
+    private readonly PaymentService paymentService;
+    private readonly ReservationRepository reservationRepository;
+    private readonly Sms sms;
 
-    public ReservationService(Course course)
+    public ReservationService(
+        Course course,
+        SeatAvailabilityService seatService,
+        PriceCalculator priceCalculator,
+        PaymentService paymentService,
+        ReservationRepository reservationRepository,
+        Sms sms)
     {
         this.course = course;
+        this.seatService = seatService;
+        this.priceCalculator = priceCalculator;
+        this.paymentService = paymentService;
+        this.reservationRepository = reservationRepository;
+        this.sms = sms;
     }
 
     public string Reserve(Student student)
     {
-        if (course.Seats <= 0) return "FULL";
-        int fee = course.Fee;
-        int total = student.Plan == "STUDENT" ? (int)(fee * 90L / 100) : fee;
-        Charges.Add(total);
-        course.Seats--;
-        Rows.Add(new Reservation(student.Name, course.Title, total));
-        string price = $"{total / 100},{total % 100:D2} €";
-        Messages.Add($"{student.Name}, {course.Title} u konfirmua për {price}");
+        if (!seatService.HasAvailableSeats(course))
+            return "FULL";
+
+        int total = priceCalculator.CalculatePrice(student, course);
+
+        paymentService.AddPayment(total);
+        seatService.ReserveSeat(course);
+
+        var reservation = new Reservation(
+            student.Name,
+            course.Title,
+            total
+        );
+
+        reservationRepository.AddReservation(reservation);
+
+        sms.SendConfirmation(student, course, total);
+
         return "CONFIRMED";
     }
 }
