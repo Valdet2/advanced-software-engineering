@@ -1,0 +1,15 @@
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\bin\Debug\net8.0\IspLab.exe
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\bin\Debug\net8.0\IspLab.deps.json
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\bin\Debug\net8.0\IspLab.runtimeconfig.json
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\bin\Debug\net8.0\IspLab.dll
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\bin\Debug\net8.0\IspLab.pdb
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\obj\Debug\net8.0\IspLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\obj\Debug\net8.0\IspLab.AssemblyInfoInputs.cache
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\obj\Debug\net8.0\IspLab.AssemblyInfo.cs
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\obj\Debug\net8.0\IspLab.csproj.CoreCompileInputs.cache
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\obj\Debug\net8.0\IspLab.sourcelink.json
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\obj\Debug\net8.0\IspLab.dll
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\obj\Debug\net8.0\refint\IspLab.dll
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\obj\Debug\net8.0\IspLab.pdb
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\obj\Debug\net8.0\IspLab.genruntimeconfig.cache
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\05-ISP\CSharp\obj\Debug\net8.0\ref\IspLab.dll

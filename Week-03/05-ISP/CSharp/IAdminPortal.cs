@@ -1,8 +1,7 @@
 namespace IspLab;
 
-public interface IPortal
+public interface IAdminPortal
 {
-    string Reserve(Student student);
     void AddSeats(int number);
     int Count();
 }

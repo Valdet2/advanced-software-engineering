@@ -1,0 +1,15 @@
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\bin\Debug\net8.0\LspLab.exe
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\bin\Debug\net8.0\LspLab.deps.json
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\bin\Debug\net8.0\LspLab.runtimeconfig.json
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\bin\Debug\net8.0\LspLab.dll
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\bin\Debug\net8.0\LspLab.pdb
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\obj\Debug\net8.0\LspLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\obj\Debug\net8.0\LspLab.AssemblyInfoInputs.cache
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\obj\Debug\net8.0\LspLab.AssemblyInfo.cs
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\obj\Debug\net8.0\LspLab.csproj.CoreCompileInputs.cache
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\obj\Debug\net8.0\LspLab.sourcelink.json
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\obj\Debug\net8.0\LspLab.dll
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\obj\Debug\net8.0\refint\LspLab.dll
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\obj\Debug\net8.0\LspLab.pdb
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\obj\Debug\net8.0\LspLab.genruntimeconfig.cache
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\03-LSP\CSharp\obj\Debug\net8.0\ref\LspLab.dll

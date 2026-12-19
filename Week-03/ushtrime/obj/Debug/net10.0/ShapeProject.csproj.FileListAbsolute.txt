@@ -1,0 +1,15 @@
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\bin\Debug\net10.0\ShapeProject.exe
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\bin\Debug\net10.0\ShapeProject.deps.json
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\bin\Debug\net10.0\ShapeProject.runtimeconfig.json
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\bin\Debug\net10.0\ShapeProject.dll
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\bin\Debug\net10.0\ShapeProject.pdb
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\obj\Debug\net10.0\ShapeProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\obj\Debug\net10.0\ShapeProject.AssemblyInfoInputs.cache
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\obj\Debug\net10.0\ShapeProject.AssemblyInfo.cs
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\obj\Debug\net10.0\ShapeProject.csproj.CoreCompileInputs.cache
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\obj\Debug\net10.0\ShapeProject.sourcelink.json
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\obj\Debug\net10.0\ShapeProject.dll
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\obj\Debug\net10.0\refint\ShapeProject.dll
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\obj\Debug\net10.0\ShapeProject.pdb
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\obj\Debug\net10.0\ShapeProject.genruntimeconfig.cache
+C:\Users\student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\ushtrime\obj\Debug\net10.0\ref\ShapeProject.dll

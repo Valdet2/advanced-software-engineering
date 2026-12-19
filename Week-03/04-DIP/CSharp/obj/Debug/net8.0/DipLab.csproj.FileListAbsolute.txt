@@ -1,0 +1,15 @@
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\bin\Debug\net8.0\DipLab.exe
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\bin\Debug\net8.0\DipLab.deps.json
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\bin\Debug\net8.0\DipLab.runtimeconfig.json
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\bin\Debug\net8.0\DipLab.dll
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\bin\Debug\net8.0\DipLab.pdb
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\obj\Debug\net8.0\DipLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\obj\Debug\net8.0\DipLab.AssemblyInfoInputs.cache
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\obj\Debug\net8.0\DipLab.AssemblyInfo.cs
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\obj\Debug\net8.0\DipLab.csproj.CoreCompileInputs.cache
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\obj\Debug\net8.0\DipLab.sourcelink.json
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\obj\Debug\net8.0\DipLab.dll
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\obj\Debug\net8.0\refint\DipLab.dll
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\obj\Debug\net8.0\DipLab.pdb
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\obj\Debug\net8.0\DipLab.genruntimeconfig.cache
+C:\Users\Student.FSHK\Documents\GitHub\advanced-software-engineering\Week-03\04-DIP\CSharp\obj\Debug\net8.0\ref\DipLab.dll

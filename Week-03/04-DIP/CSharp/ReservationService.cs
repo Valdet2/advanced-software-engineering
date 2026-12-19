@@ -1,23 +1,36 @@
+
 namespace DipLab;
 
 public sealed class ReservationService : IBooking, IAdministration
 {
-    public Card Payment { get; } = new();
+    public IPaymentPort Payment { get; }
+
     private readonly Seats seats = new();
+
     public Course Course { get; } = new();
     public Pricing Pricing { get; } = new();
     public MemoryStore Store { get; } = new();
     public Sms Notifier { get; } = new();
 
+    public ReservationService(IPaymentPort payment)
+    {
+        Payment = payment ?? throw new ArgumentNullException(nameof(payment));
+    }
+
     public string Reserve(Student student)
     {
         if (!seats.Available(Course)) return "FULL";
+
         int total = Pricing.Price(student.Plan, Course.Fee);
+
         if (!Payment.Charge(total)) return "DECLINED";
+
         var row = new Reservation(student.Name, Course.Title, total);
+
         seats.Take(Course);
         Store.Save(row);
         Notifier.Send(row);
+
         return "CONFIRMED";
     }
 
@@ -25,7 +38,9 @@ public sealed class ReservationService : IBooking, IAdministration
 
     public void AddSeats(int number)
     {
-        if (number <= 0) throw new ArgumentOutOfRangeException(nameof(number));
+        if (number <= 0)
+            throw new ArgumentOutOfRangeException(nameof(number));
+
         Course.Seats += number;
     }
 }
