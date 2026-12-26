@@ -38,10 +38,45 @@ public sealed class Reservation
         public Builder SmsEnabled(bool v) { sms = v; return this; }
         public Builder Priority(bool v) { priority = v; return this; }
 
-        public Reservation Build()
+       public Reservation Build()
         {
-            // TODO 1: kontrollo fushat dhe kanalet. Përdor ArgumentException.
-            return new Reservation(student, course, email, phone, mail, sms, priority);
+            if (string.IsNullOrWhiteSpace(student))
+                {
+                    throw new ArgumentException("Student name is required.");
+                }
+
+            if (string.IsNullOrWhiteSpace(course))
+                {
+                    throw new ArgumentException("Course name is required.");
+                }
+
+            if (!mail && !sms)
+                {
+                    throw new ArgumentException(
+                    "At least one notification channel must be enabled.");
+                }
+
+            if (mail && string.IsNullOrWhiteSpace(email))
+                {
+                    throw new ArgumentException(
+                    "Email address is required when email notifications are enabled.");
+                }
+
+            if (sms && string.IsNullOrWhiteSpace(phone))
+                {
+                    throw new ArgumentException(
+                    "Phone number is required when SMS notifications are enabled.");
+                }
+
+            return new Reservation(
+                student,
+                course,
+                email?.Trim(),
+                phone?.Trim(),
+                mail,
+                sms,
+                priority
+            );
         }
     }
 }
